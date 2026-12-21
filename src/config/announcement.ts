@@ -5,5 +5,6 @@ export const announcement = {
   /** Set to false to hide the banner sitewide. */
   enabled: false,
   /** The message shown to all visitors. Keep it short. */
-  message: 'Our offices will be closed Thurs, November 26, and Fri, November 27, in observance of Thanksgiving',
+  message: 'Our offices will be closed Thurs, December 24, and Fri, December 25, in observance of the Christmas holiday',
 } as const
+ 
